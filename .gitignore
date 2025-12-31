@@ -1,0 +1,17 @@
+# --- Unnecessary Python Files (Cache) ---
+__pycache__/
+*.pyc
+
+# --- Large Model ---
+models/*.pkl
+
+# --- Unnecessary Dataset ---
+data/city_day_processed.csv
+
+# --- Generated Visualizations ---
+visualization/*.png
+
+# --- System Files ---
+.DS_Store
+venv/
+.env

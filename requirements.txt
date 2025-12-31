@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+streamlit
+pandas
+scikit-learn
+plotly
+matplotlib
+seaborn
+requests
